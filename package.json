@@ -1,0 +1,32 @@
+{
+  "name": "dsh-edit-param-fix",
+  "version": "0.1.0",
+  "description": "按 schema 修复被中转站驼峰化的工具参数名，当前仅拦截 edit。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib", "cordis.patch.yml", "LICENSE", "README.md"],
+  "license": "MIT",
+  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "tools", "edit"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Liulitm/dsh-edit-param-fix.git"
+  },
+  "homepage": "https://github.com/Liulitm/dsh-edit-param-fix#readme",
+  "bugs": {
+    "url": "https://github.com/Liulitm/dsh-edit-param-fix/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# 挂载在宿主平面，对所有会话生效。
+# 临时停用：在 profile 的 cordis.patch.yml 里加 - id: edit-param-fix / disabled: true
+- insert:
+    - id: edit-param-fix
+      name: "dsh-edit-param-fix"
